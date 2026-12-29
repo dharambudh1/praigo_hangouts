@@ -26,13 +26,15 @@ College plans usually die in messy WhatsApp groups — buried messages, awkward 
 
 Captured directly from **Android Emulator (API 37)** and **iOS Simulator (iPhone 18 Pro, iOS 27.3)**.
 
-| Screen | Android | iOS |
-| :--- | :---: | :---: |
-| **1. Campus** | <img src="docs/screenshots/android/01_campus.png" width="240" alt="Android Campus feed" /> | <img src="docs/screenshots/ios/01_campus.png" width="240" alt="iOS Campus feed" /> |
-| **2. My plans** | <img src="docs/screenshots/android/02_my_plans.png" width="240" alt="Android My plans" /> | <img src="docs/screenshots/ios/02_my_plans.png" width="240" alt="iOS My plans" /> |
-| **3. Start a hangout** | <img src="docs/screenshots/android/03_start_hangout.png" width="240" alt="Android Start a hangout" /> | <img src="docs/screenshots/ios/03_start_hangout.png" width="240" alt="iOS Start a hangout" /> |
-| **4. Manage a hangout** | <img src="docs/screenshots/android/04_manage_hangout.png" width="240" alt="Android Manage a hangout" /> | <img src="docs/screenshots/ios/04_manage_hangout.png" width="240" alt="iOS Manage a hangout" /> |
-| **5. Switch student** | <img src="docs/screenshots/android/05_switch_student.png" width="240" alt="Android Switch student" /> | <img src="docs/screenshots/ios/05_switch_student.png" width="240" alt="iOS Switch student" /> |
+### Android
+| 1. Campus | 2. My plans | 3. Start a hangout | 4. Manage a hangout | 5. Switch student |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/android/01_campus.png" width="175" alt="Android Campus feed" /> | <img src="docs/screenshots/android/02_my_plans.png" width="175" alt="Android My plans" /> | <img src="docs/screenshots/android/03_start_hangout.png" width="175" alt="Android Start a hangout" /> | <img src="docs/screenshots/android/04_manage_hangout.png" width="175" alt="Android Manage a hangout" /> | <img src="docs/screenshots/android/05_switch_student.png" width="175" alt="Android Switch student" /> |
+
+### iOS
+| 1. Campus | 2. My plans | 3. Start a hangout | 4. Manage a hangout | 5. Switch student |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/ios/01_campus.png" width="175" alt="iOS Campus feed" /> | <img src="docs/screenshots/ios/02_my_plans.png" width="175" alt="iOS My plans" /> | <img src="docs/screenshots/ios/03_start_hangout.png" width="175" alt="iOS Start a hangout" /> | <img src="docs/screenshots/ios/04_manage_hangout.png" width="175" alt="iOS Manage a hangout" /> | <img src="docs/screenshots/ios/05_switch_student.png" width="175" alt="iOS Switch student" /> |
 
 ---
 
