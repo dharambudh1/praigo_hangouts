@@ -1,0 +1,79 @@
+# Strict static analysis configuration for PRAiGO Hangouts.
+# Enforces type safety, clean Dart style, immutability, and maintainable code.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    # Disallow implicit dynamic and overly loose casts/inference.
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+  errors:
+    # Treat common bug patterns as errors so CI/reviewers catch them early.
+    always_declare_return_types: error
+    avoid_dynamic_calls: error
+    cancel_subscriptions: error
+    close_sinks: error
+    missing_required_param: error
+    missing_return: error
+    todo: ignore
+    # Keep package:flutter/material.dart compatible across Flutter 3.x versions.
+    deprecated_member_use: info
+
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+
+linter:
+  rules:
+    # Types & safety
+    always_declare_return_types: true
+    avoid_dynamic_calls: true
+    avoid_empty_else: true
+    avoid_returning_null_for_void: true
+    avoid_slow_async_io: true
+    avoid_type_to_string: true
+    cancel_subscriptions: true
+    close_sinks: true
+    no_duplicate_case_values: true
+    null_closures: true
+    throw_in_finally: true
+    unawaited_futures: true
+    unnecessary_statements: true
+
+    # Immutability & const discipline
+    prefer_const_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_final_fields: true
+    prefer_final_in_for_each: true
+    prefer_final_locals: true
+
+    # Readability & consistency
+    always_put_required_named_parameters_first: false
+    annotate_overrides: true
+    avoid_bool_literals_in_conditional_expressions: true
+    avoid_redundant_argument_values: true
+    avoid_unused_constructor_parameters: true
+    directives_ordering: true
+    prefer_expression_function_bodies: false
+    prefer_if_null_operators: true
+    prefer_is_empty: true
+    prefer_is_not_empty: true
+    prefer_single_quotes: true
+    require_trailing_commas: false
+    sized_box_for_whitespace: true
+    sort_child_properties_last: true
+    unnecessary_brace_in_string_interps: true
+    unnecessary_lambdas: true
+    unnecessary_null_checks: true
+    unnecessary_parenthesis: true
+    unnecessary_this: true
+    use_build_context_synchronously: true
+    use_enums: true
+    use_key_in_widget_constructors: true
+    use_named_constants: true
+    use_super_parameters: true
