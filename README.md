@@ -62,6 +62,8 @@ I left out login/Firebase, full chat, and maps on purpose. Opening straight into
 
 ## 4. How to Get Started
 
+> **Quick try (Android):** [Download universal release APK (`PRAiGO-v1.0.0.apk`)](https://github.com/dharambudh1/praigo_hangouts/releases/tag/v1.0.0)
+
 ### Prerequisites
 - Flutter 3.x (verified with **Flutter 3.50.0 / Dart 3.14.0**)
 - Supported platforms: **Android** and **iOS**
