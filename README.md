@@ -24,6 +24,8 @@ College plans usually die in messy WhatsApp groups — buried messages, awkward 
 
 ## 2. Screenshots (Android + iOS)
 
+> **[Watch the Demo Video (`docs/demo_video.mp4`)](docs/demo_video.mp4)** — 1m 11s walkthrough.
+
 Captured directly from **Android Emulator (API 37)** and **iOS Simulator (iPhone 18 Pro, iOS 27.3)**.
 
 ### Android
