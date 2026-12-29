@@ -25,9 +25,9 @@ College plans usually die in messy WhatsApp groups — buried messages, awkward 
 ## 2. Demo Video & Screenshots (Android + iOS)
 
 ### Demo Video
-[![Watch PRAiGO Demo Video](docs/demo_poster.png)](docs/demo_video.mp4)
+[![PRAiGO Demo Preview](docs/demo_preview.gif)](docs/demo_video.mp4)
 
-*[Click the preview or here to watch/download `demo_video.mp4`](docs/demo_video.mp4) (1m 11s, 1.4 MB)*
+*[Click to watch/download the full HD `demo_video.mp4`](docs/demo_video.mp4) (1m 11s, 1.4 MB)*
 
 ### Screenshots
 Captured directly from **Android Emulator (API 37)** and **iOS Simulator (iPhone 18 Pro, iOS 27.3)**.
