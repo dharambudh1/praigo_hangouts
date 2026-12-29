@@ -18,7 +18,7 @@ College plans usually die in messy WhatsApp groups — buried messages, awkward 
 - Starting a hangout takes seconds using quick spot chips, time presets, and a simple headcount stepper.
 - Joining and leaving updates spot counts immediately, enforces full-hangout and duplicate-join guards, and survives app restarts.
 
-*(See the [Product Note](#product-note-1-page-max) section below for Dharam's own product reflections.)*
+*(See the [Product Note](#4-product-note-1-page-max) section below for product decisions and next steps.)*
 
 ---
 
@@ -65,7 +65,23 @@ flutter test integration_test/app_flow_test.dart
 
 ---
 
-## 4. Features
+## 4. Product Note (1 Page Max)
+
+### Who did you build this for?
+I built this for college students right after a long class ends, after finishing their day, or while staying at the hostel with some free time. Maybe they want to grab chai and snacks at the canteen, go to the library to study, play a quick game, or just chill. Usually they message a WhatsApp group, and it gets buried under memes and class notes because WhatsApp is not made just for campus hangouts. PRAiGO is built only for this. You open one screen and immediately see who is actually stepping out right now.
+
+### One thing you decided that the brief didn't tell you (and the option you turned down)
+I kept hangouts visible for 20 minutes after their start time, with a small label like "Started 10m ago". If someone posts chai at 4:00 PM and another student opens the app at 4:05 PM, the group is probably still there. Hiding it at 4:00 PM sharp did not feel realistic for campus life. The option I turned down was treating hangouts like calendar events that disappear the exact minute they start.
+
+### What you'd build next (and the number that would tell you it worked)
+Next, I would connect a real backend and add simple phone notifications so students know when a new hangout pops up nearby. The number I would watch is how many posted hangouts get at least one other student to join before the start time.
+
+### What you left out on purpose
+I left out login/Firebase, full chat, and maps on purpose. Opening straight into a working week 1 feed lets anyone test the app right away without any setup. I skipped chat so it stays about quick meetups and does not turn into another noisy WhatsApp group. Maps and payments can wait until students actually use the core app on one campus.
+
+---
+
+## 5. Features
 
 - **Live Campus Feed (`Next few hours`)**: Scannable cards with category pill, title, place, relative + clock start time, urgency-highlighted spots left, host attribution, and outlined attendee portrait stack.
 - **Create, Edit & Cancel Hangouts**: Scrollable bottom sheet with quick campus spot chips, time presets (`+20m`, `+45m`, `+1h`, `+2h`) + native time picker, max-people stepper (host auto-counted), optional note, and inline validation.
@@ -78,7 +94,7 @@ flutter test integration_test/app_flow_test.dart
 
 ---
 
-## 5. Architecture
+## 6. Architecture
 
 Built with clean separation and **beginner-friendly Riverpod** — no `get_it`, no `build_runner`, no Firebase setup friction, and every Dart file kept under 200 lines.
 
@@ -131,21 +147,3 @@ docs/screenshots/
 ├── android/                   # 5 Android screenshots
 └── ios/                       # 5 iOS screenshots
 ```
-
----
-
-## Product Note (1 Page Max)
-
-> *Please write this section yourself before submitting.*
-
-### Who did you build this for?
-<!-- One student and one moment in their day. -->
-
-### One thing you decided that the brief didn't tell you (and the option you turned down)
-<!-- Explain the decision, why it matters for real students, and what alternative you skipped. -->
-
-### What you'd build next (and the number that would tell you it worked)
-<!-- One concrete next bet + the metric you'd watch to judge it. -->
-
-### What you left out on purpose
-<!-- What you deliberately excluded from this version and why. -->
