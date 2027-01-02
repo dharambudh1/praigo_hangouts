@@ -1,3 +1,4 @@
+// Purpose: Main shell hosting the Campus feed tab, My plans tab, search bar, filters, and PopScope.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hugeicons/hugeicons.dart';
 import 'package:material_ui/material_ui.dart';

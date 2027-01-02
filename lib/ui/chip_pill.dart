@@ -1,3 +1,4 @@
+// Purpose: Custom unclipped filter/selection pill chip with HugeIcons support.
 import 'package:hugeicons/hugeicons.dart';
 import 'package:material_ui/material_ui.dart';
 

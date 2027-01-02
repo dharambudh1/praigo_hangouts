@@ -1,9 +1,9 @@
+// Purpose: Hangout detail bottom sheet with attendee list, leave/undo, and host edit/cancel actions.
 import 'package:alert_info/alert_info.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hugeicons/hugeicons.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
-
 import '../data.dart';
 import '../models.dart';
 import '../providers.dart';

@@ -1,3 +1,4 @@
+// Purpose: Repository interface, resilient SharedPreferences storage, in-memory test repo, and week-1 campus seed data.
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';

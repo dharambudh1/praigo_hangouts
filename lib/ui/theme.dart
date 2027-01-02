@@ -1,3 +1,4 @@
+// Purpose: Design tokens, color palette, typography, and Material 3 theme inspired by ionio.ai.
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 

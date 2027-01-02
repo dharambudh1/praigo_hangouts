@@ -1,3 +1,4 @@
+// Purpose: Pure business rules for join/leave guards, capacity checks, CRUD, filtering, and time formatting.
 import 'models.dart';
 
 /// Simple, pure business rules for hangouts (no Flutter, no storage).

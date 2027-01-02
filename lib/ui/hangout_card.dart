@@ -1,3 +1,4 @@
+// Purpose: Hangout card UI with SpotsPill, attendee avatar stack, and Join/Going/Full/Manage actions.
 import 'package:alert_info/alert_info.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hugeicons/hugeicons.dart';

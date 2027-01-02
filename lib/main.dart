@@ -1,3 +1,4 @@
+// Purpose: App entry point, lightweight startup, error boundary, keyboard dismissal, and splash gate.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 

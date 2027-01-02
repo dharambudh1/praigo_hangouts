@@ -1,6 +1,6 @@
+// Purpose: Riverpod providers, HangoutsNotifier state actions, derived lists, and race guards.
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
 import 'data.dart';
 import 'models.dart';
 import 'rules.dart';

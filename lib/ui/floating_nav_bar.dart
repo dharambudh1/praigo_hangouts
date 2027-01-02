@@ -1,3 +1,4 @@
+// Purpose: Floating notched bottom navigation bar with centered Start hangout button and live counts.
 import 'package:hugeicons/hugeicons.dart';
 import 'package:material_ui/material_ui.dart';
 

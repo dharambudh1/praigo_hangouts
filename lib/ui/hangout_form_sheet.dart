@@ -1,3 +1,4 @@
+// Purpose: Create and edit hangout bottom sheet with quick spot/time chips, stepper, and validation.
 import 'package:alert_info/alert_info.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hugeicons/hugeicons.dart';

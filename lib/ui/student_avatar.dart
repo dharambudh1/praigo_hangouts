@@ -1,3 +1,4 @@
+// Purpose: Outlined circular portrait avatar backed by offline assets with initials fallback.
 import 'package:material_ui/material_ui.dart';
 
 import '../models.dart';

@@ -1,3 +1,4 @@
+// Purpose: Immutable data models (Student, Hangout, enums) and sealed action result types.
 import 'package:hugeicons/hugeicons.dart';
 import 'package:material_ui/material_ui.dart';
 

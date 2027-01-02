@@ -1,3 +1,4 @@
+// Purpose: Centralized alert_info toast helper with safe mounted checks and bottom positioning.
 import 'package:alert_info/alert_info.dart';
 import 'package:material_ui/material_ui.dart';
 

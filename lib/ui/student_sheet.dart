@@ -1,3 +1,4 @@
+// Purpose: Demo student persona switcher and week-1 sample data reset bottom sheet.
 import 'package:alert_info/alert_info.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hugeicons/hugeicons.dart';
